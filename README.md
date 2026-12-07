@@ -25,7 +25,7 @@ Para outra hospedagem, envie o conteúdo de `public` para a raiz pública. Os ca
 - `public/css/brand.css`: identidade visual, vídeo e refinamentos responsivos.
 - `public/css/fonts.css` e `public/assets/fonts`: fontes locais.
 - `public/assets/brand`: logos oficiais, favicon e capa do vídeo.
-- `public/assets/clients`: capturas reais dos nove clientes, otimizadas em WebP.
+- `public/assets/clients`: capturas reais dos clientes, otimizadas em WebP.
 - `public/assets/services`: imagens dos serviços, otimizadas em WebP.
 
 O HTML inicial e os componentes de `page.js` representam o mesmo conteúdo. Alterações de textos ou estrutura devem ser feitas nos dois para preservar a hidratação do React. Os módulos adicionais de animação e os estilos podem ser editados diretamente.
